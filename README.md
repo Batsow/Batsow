@@ -12,8 +12,8 @@ My current interests are **backend development, software engineering, and data e
 
 ## Featured projects
 
-### [LogisticsConnect](https://github.com/Batsow/sin-001-logisticsconnect)
-A Java and Maven systems-integration project exploring REST APIs and asynchronous messaging with ActiveMQ/JMS across multiple services.
+### [Weather Data Engineering Pipeline](https://github.com/Batsow/Data_engineering-application)
+A Python project that works with weather data from the Open-Meteo API for Johannesburg. The code is organised into extraction, transformation, and loading stages: it saves raw JSON data, uses pandas to transform hourly weather observations, validates the data, writes cleaned CSV output, and loads records into a SQLite database. It also includes SQL-based summaries, data-quality checks, and a scheduler. This project is still being developed.
 
 ### [Cryptography From First Principles](https://github.com/Batsow/Crypto_project)
 A Python project implementing classical ciphers and the mathematical concepts behind them, including modular arithmetic, GCD, the Extended Euclidean Algorithm, and modular inverses. Includes tests using Python's `unittest` framework.
@@ -24,8 +24,8 @@ A portfolio website showcasing my background and work.
 ## Technologies and tools
 
 - **Languages:** Java, Python, SQL
-- **Backend and integration:** REST APIs, Maven, ActiveMQ/JMS
-- **Data:** pandas, CSV-based data processing
+- **Data engineering:** requests, pandas, SQLite, CSV and JSON data processing
+- **Automation:** Python `schedule`
 - **Testing and tools:** JUnit, pytest, Python `unittest`, Git, GitHub
 
 I am continuing to develop these skills through coursework and hands-on projects. The list reflects tools and technologies I have worked with, not a claim of mastery.
